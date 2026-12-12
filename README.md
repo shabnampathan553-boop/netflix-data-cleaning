@@ -1,24 +1,10 @@
-Netflix Data Cleaning
 
-Project Overview
+# Netflix Data Cleaning Project
 
-This project involves cleaning the Netflix Movies and TV Shows dataset using Python.
+## Project URL
+PASTE_COPIED_PROJECT_URL_HERE
 
-Data Cleaning Steps
-
-- Checked missing values.
-- Removed duplicate records.
-- Handled missing data.
-- Cleaned column names.
-- Saved the cleaned dataset as a CSV file.
-
-Tools Used
-
-- Python
-- Pandas
-- Google Colab
-- Jupyter Notebook
-
-Project Repository
-
+## GitHub Repository
 https://github.com/shabnampathan553-boop/netflix-data-cleaning
+
+https://roadmap.sh/projects/cleaning-netflix-dataset
